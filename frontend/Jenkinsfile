@@ -1,0 +1,11 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Deploy Express Frontend') {
+            steps {
+                sh 'sudo -n /usr/local/bin/deploy-express.sh'
+            }
+        }
+    }
+}

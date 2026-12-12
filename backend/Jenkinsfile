@@ -1,0 +1,11 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Deploy Flask Backend') {
+            steps {
+                sh 'sudo -n /usr/local/bin/deploy-flask.sh'
+            }
+        }
+    }
+}
